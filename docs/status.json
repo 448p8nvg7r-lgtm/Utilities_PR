@@ -1,80 +1,80 @@
 {
- "generatedAt": "2026-12-14T14:17:56.384Z",
+ "generatedAt": "2026-12-14T16:07:17.729Z",
  "luma": {
   "ok": true,
-  "fetchedAt": "2026-12-14T14:17:31.488Z",
-  "ms": 177,
-  "totalOut": 4468,
+  "fetchedAt": "2026-12-14T16:06:53.264Z",
+  "ms": 590,
+  "totalOut": 5247,
   "totalClients": 1468223,
-  "totalPct": 0.3043134455733223,
-  "plannedOut": 829,
+  "totalPct": 0.35737078086911866,
+  "plannedOut": 1281,
   "regions": [
    {
     "name": "Caguas",
-    "out": 2574,
+    "out": 1713,
     "total": 250514,
-    "pct": 1.0274874857293403,
-    "planned": 697
+    "pct": 0.6837941192907382,
+    "planned": 716
    },
    {
     "name": "Ponce",
-    "out": 968,
+    "out": 1114,
     "total": 212508,
-    "pct": 0.4555122630677433,
-    "planned": 0
-   },
-   {
-    "name": "Bayamon",
-    "out": 504,
-    "total": 216496,
-    "pct": 0.23279875840662181,
-    "planned": 50
-   },
-   {
-    "name": "San Juan",
-    "out": 137,
-    "total": 253068,
-    "pct": 0.054135647335893905,
-    "planned": 82
-   },
-   {
-    "name": "Arecibo",
-    "out": 115,
-    "total": 177369,
-    "pct": 0.06483658361945999,
+    "pct": 0.5242155589436633,
     "planned": 0
    },
    {
     "name": "Mayaguez",
-    "out": 92,
+    "out": 871,
     "total": 216605,
-    "pct": 0.042473627109254175,
+    "pct": 0.40211444795826506,
+    "planned": 433
+   },
+   {
+    "name": "Bayamon",
+    "out": 651,
+    "total": 216496,
+    "pct": 0.3006983962752199,
+    "planned": 50
+   },
+   {
+    "name": "San Juan",
+    "out": 556,
+    "total": 253068,
+    "pct": 0.21970379502742346,
+    "planned": 82
+   },
+   {
+    "name": "Arecibo",
+    "out": 305,
+    "total": 177369,
+    "pct": 0.1719578956863939,
     "planned": 0
    },
    {
     "name": "Carolina",
-    "out": 78,
+    "out": 37,
     "total": 141663,
-    "pct": 0.05506024861819953,
+    "pct": 0.026118323062479267,
     "planned": 0
    }
   ],
-  "reportedAt": "12/14/2026 10:15 AM",
+  "reportedAt": "12/14/2026 12:05 PM",
   "loadShedding": false
  },
  "genera": {
   "ok": true,
-  "fetchedAt": "2026-12-14T14:17:31.522Z",
-  "ms": 149,
-  "generation": 1972,
-  "spinning": 348,
-  "operating": 633,
-  "available": 2594,
-  "demand": 1952,
+  "fetchedAt": "2026-12-14T16:06:53.018Z",
+  "ms": 297,
+  "generation": 1884,
+  "spinning": 364,
+  "operating": 742,
+  "available": 2609,
+  "demand": 1864,
   "peakToday": 2157,
   "peakMonth": 2683,
   "peakYear": 3234,
-  "updated": "12/14/2026 10:12:04 AM",
+  "updated": "12/14/2026 12:02:04 PM",
   "fuel": [
    {
     "fuel": "Bunker",
@@ -86,129 +86,129 @@
    },
    {
     "fuel": "LNG",
-    "pct": 41
+    "pct": 39
    },
    {
     "fuel": "Coal",
-    "pct": 22
+    "pct": 23
    },
    {
     "fuel": "Renew",
-    "pct": 4
+    "pct": 5
    }
   ],
   "plants": [
    {
     "type": "COGEN",
-    "name": "AES",
-    "mw": 436
+    "name": "Ecoelectrica",
+    "mw": 446
    },
    {
     "type": "COGEN",
-    "name": "Ecoelectrica",
-    "mw": 414
+    "name": "AES",
+    "mw": 433
    },
    {
     "type": "Vapor",
     "name": "Costa Sur",
-    "mw": 301.72
+    "mw": 278.12
    },
    {
     "type": "Vapor",
     "name": "Palo Seco",
-    "mw": 267.47
+    "mw": 240.64
    },
    {
     "type": "Ciclo Combinado",
     "name": "San Juan",
-    "mw": 119.8
+    "mw": 119.9
    },
    {
     "type": "Vapor",
     "name": "Aguirre",
-    "mw": 106.89
-   },
-   {
-    "type": "Turbina de Gas",
-    "name": "Estaciones GT",
-    "mw": 87.67
+    "mw": 107.19
    },
    {
     "type": "Renovable",
     "name": "Solar",
-    "mw": 68.79
+    "mw": 79.89
    },
    {
     "type": "Ciclo Combinado",
     "name": "Aguirre Stag 1",
-    "mw": 59.43
+    "mw": 60.19
    },
    {
     "type": "Turbina de Gas",
     "name": "Cambalache",
-    "mw": 51.13
+    "mw": 51.03
+   },
+   {
+    "type": "Turbina de Gas",
+    "name": "Estaciones GT",
+    "mw": 32.56
    },
    {
     "type": "Ciclo Combinado",
     "name": "Aguirre Stag 2",
-    "mw": 30.19
+    "mw": 30.94
    },
    {
     "type": "Renovable",
     "name": "Wind",
-    "mw": 23
+    "mw": 22.4
    },
    {
     "type": "Turbina de Gas",
     "name": "Mayaguez",
-    "mw": 20.5
-   },
-   {
-    "type": "Renovable",
-    "name": "Landfill",
-    "mw": 2.55
+    "mw": 5.2
    },
    {
     "type": "Hidroelectricas",
     "name": "Yauco",
-    "mw": 2.15
+    "mw": 2.13
+   },
+   {
+    "type": "Renovable",
+    "name": "Landfill",
+    "mw": 2.02
    },
    {
     "type": "Turbina de Gas",
     "name": "Palo Seco",
-    "mw": 1.13
+    "mw": 1.15
    },
    {
-    "type": "Turbina de Gas",
-    "name": "Aguirre",
-    "mw": 0.02
+    "type": "Hidroelectricas",
+    "name": "Dos Bocas",
+    "mw": 0.01
    }
   ],
-  "reserve": 633,
+  "reserve": 742,
   "category": "sufficient"
  },
  "prasa": {
   "ok": true,
-  "fetchedAt": "2026-12-14T14:17:48.785Z",
-  "ms": 17411,
+  "fetchedAt": "2026-12-14T16:07:10.228Z",
+  "ms": 17506,
   "reservoirs": [
    {
     "id": "50059000",
     "name": "Carraízo (Lago Loíza)",
     "serves": "San Juan metro",
     "ok": true,
-    "level": 40.877,
+    "level": 40.88,
     "unit": "m",
-    "time": "2026-12-14T13:45:00.000Z",
-    "change24h": 0,
+    "time": "2026-12-14T14:45:00.000Z",
+    "change24h": 0.01,
     "change7d": 0,
     "spark": [
-     40.86,
+     40.87,
      40.87,
      40.88,
      40.89,
      40.89,
-     40.89,
+     40.9,
      40.9,
      40.9,
      40.9,
@@ -216,8 +216,7 @@
      40.9,
      40.91,
      40.91,
-     40.91,
-     40.91,
+     40.9,
      40.9,
      40.9,
      40.9,
@@ -227,10 +226,11 @@
      40.89,
      40.88,
      40.88,
+     40.88,
      40.87,
      40.87,
      40.87,
-     40.87
+     40.88
     ]
    },
    {
@@ -238,39 +238,39 @@
     "name": "La Plata",
     "serves": "Metro / north",
     "ok": true,
-    "level": 41.73,
+    "level": 41.724,
     "unit": "m",
-    "time": "2026-12-14T13:45:00.000Z",
+    "time": "2026-12-14T14:45:00.000Z",
     "change24h": -0.12,
-    "change7d": -0.57,
+    "change7d": -0.58,
     "spark": [
      42.3,
      42.31,
      42.3,
      42.3,
      42.3,
-     42.29,
+     42.28,
      42.28,
      42.26,
      42.25,
-     42.23,
      42.22,
-     42.2,
-     42.18,
-     42.16,
-     42.13,
-     42.1,
-     42.07,
-     42.04,
-     42.01,
-     41.98,
-     41.96,
+     42.21,
+     42.19,
+     42.17,
+     42.15,
+     42.12,
+     42.09,
+     42.06,
+     42.03,
+     42,
+     41.97,
+     41.95,
      41.92,
-     41.9,
-     41.87,
+     41.89,
+     41.86,
      41.84,
-     41.82,
-     41.78,
+     41.8,
+     41.77,
      41.75
     ]
    },
@@ -279,9 +279,9 @@
     "name": "Cidra",
     "serves": "Cidra, Cayey, Caguas",
     "ok": true,
-    "level": 401.153,
+    "level": 401.15,
     "unit": "m",
-    "time": "2026-12-14T13:45:00.000Z",
+    "time": "2026-12-14T14:45:00.000Z",
     "change24h": 0.01,
     "change7d": 0.01,
     "spark": [
@@ -306,13 +306,13 @@
      401.14,
      401.14,
      401.14,
-     401.13,
-     401.14,
-     401.13,
      401.14,
      401.14,
      401.14,
-     401.14
+     401.14,
+     401.14,
+     401.14,
+     401.15
     ]
    },
    {
@@ -322,15 +322,15 @@
     "ok": true,
     "level": 195.928,
     "unit": "m",
-    "time": "2026-12-14T13:45:00.000Z",
+    "time": "2026-12-14T14:45:00.000Z",
     "change24h": -0.02,
-    "change7d": -0.15,
+    "change7d": -0.14,
     "spark": [
      196.09,
      196.08,
      196.07,
-     196.07,
      196.06,
+     196.07,
      196.06,
      196.05,
      196.04,
@@ -351,8 +351,8 @@
      195.96,
      195.95,
      195.95,
-     195.95,
      195.94,
+     195.93,
      195.93
     ]
    },
@@ -363,7 +363,7 @@
     "ok": true,
     "level": 148.3,
     "unit": "m",
-    "time": "2026-12-14T13:15:00.000Z",
+    "time": "2026-12-14T15:15:00.000Z",
     "change24h": -0.02,
     "change7d": -0.1,
     "spark": [
@@ -372,9 +372,9 @@
      148.4,
      148.4,
      148.4,
-     148.4,
      148.39,
      148.39,
+     148.38,
      148.38,
      148.38,
      148.37,
@@ -402,39 +402,39 @@
     "name": "Cerrillos",
     "serves": "Ponce",
     "ok": true,
-    "level": 165.781,
+    "level": 165.784,
     "unit": "m",
-    "time": "2026-12-14T13:45:00.000Z",
+    "time": "2026-12-14T14:45:00.000Z",
     "change24h": -0.05,
-    "change7d": -0.31,
+    "change7d": -0.3,
     "spark": [
      166.11,
-     166.1,
      166.09,
      166.08,
      166.07,
      166.06,
+     166.05,
      166.04,
      166.03,
-     166.02,
      166.01,
+     166,
      165.99,
      165.98,
-     165.97,
-     165.96,
+     165.98,
      165.95,
+     165.94,
      165.93,
      165.92,
      165.91,
      165.9,
-     165.89,
      165.88,
      165.87,
+     165.86,
      165.85,
      165.84,
      165.83,
      165.82,
-     165.81,
+     165.8,
      165.79
     ]
    },
@@ -443,40 +443,40 @@
     "name": "Patillas",
     "serves": "Southeast",
     "ok": true,
-    "level": 61.612,
+    "level": 61.652,
     "unit": "m",
-    "time": "2026-12-14T13:45:00.000Z",
-    "change24h": 0.05,
-    "change7d": -0.1,
+    "time": "2026-12-14T14:55:00.000Z",
+    "change24h": 0.09,
+    "change7d": -0.04,
     "spark": [
-     61.84,
-     61.77,
-     61.7,
-     61.63,
-     61.58,
-     61.58,
+     61.82,
+     61.76,
+     61.68,
+     61.6,
+     61.57,
      61.56,
-     61.54,
-     61.51,
+     61.55,
      61.53,
      61.52,
+     61.54,
+     61.54,
+     61.54,
      61.52,
-     61.53,
-     61.54,
+     61.56,
      61.55,
      61.54,
      61.54,
      61.54,
-     61.55,
      61.54,
      61.55,
-     61.55,
+     61.54,
      61.56,
      61.56,
      61.56,
+     61.57,
      61.59,
-     61.59,
-     61.61
+     61.6,
+     61.63
     ]
    },
    {
@@ -484,12 +484,15 @@
     "name": "Caonillas",
     "serves": "Arecibo / Utuado",
     "ok": true,
-    "level": 251.771,
+    "level": 251.777,
     "unit": "m",
-    "time": "2026-12-14T13:45:00.000Z",
-    "change24h": -0.01,
-    "change7d": -0.01,
+    "time": "2026-12-14T14:45:00.000Z",
+    "change24h": 0,
+    "change7d": 0,
     "spark": [
+     251.78,
+     251.78,
+     251.78,
      251.78,
      251.78,
      251.78,
@@ -499,25 +502,22 @@
      251.78,
      251.78,
      251.79,
-     251.77,
-     251.78,
-     251.78,
-     251.78,
-     251.78,
-     251.78,
-     251.78,
-     251.78,
-     251.78,
-     251.78,
-     251.78,
-     251.78,
-     251.78,
      251.78,
      251.78,
      251.78,
      251.78,
      251.77,
-     251.77
+     251.78,
+     251.78,
+     251.78,
+     251.78,
+     251.78,
+     251.78,
+     251.78,
+     251.78,
+     251.78,
+     251.78,
+     251.78
     ]
    }
   ],
@@ -529,45 +529,8 @@
   ]
  },
  "telecom": {
-  "ok": true,
-  "fetchedAt": "2026-12-14T14:17:56.384Z",
-  "ms": 25008,
-  "networks": [
-   {
-    "key": "liberty",
-    "label": "Liberty (cable / fiber)",
-    "type": "asn",
-    "code": "14638",
-    "ok": true,
-    "status": "ok",
-    "signals": {},
-    "activeAlerts": [],
-    "alerts24h": 0
-   },
-   {
-    "key": "liberty-mobile",
-    "label": "Liberty Mobile",
-    "type": "asn",
-    "code": "11992",
-    "ok": false,
-    "error": "IODA unreachable"
-   },
-   {
-    "key": "claro",
-    "label": "Claro (Datacom Caribe)",
-    "type": "asn",
-    "code": "10396",
-    "ok": false,
-    "error": "IODA unreachable"
-   },
-   {
-    "key": "pr",
-    "label": "All of Puerto Rico",
-    "type": "country",
-    "code": "PR",
-    "ok": false,
-    "error": "IODA unreachable"
-   }
-  ]
+  "ok": false,
+  "fetchedAt": "2026-12-14T16:07:17.729Z",
+  "error": "IODA API unreachable"
  }
 }
