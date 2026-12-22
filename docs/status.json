@@ -1,84 +1,84 @@
 {
- "generatedAt": "2026-12-21T23:32:36.937Z",
+ "generatedAt": "2026-12-22T04:10:52.822Z",
  "luma": {
   "ok": true,
-  "fetchedAt": "2026-12-21T23:32:25.438Z",
-  "ms": 418,
-  "totalOut": 3325,
+  "fetchedAt": "2026-12-22T04:10:47.387Z",
+  "ms": 493,
+  "totalOut": 542,
   "totalClients": 1468223,
-  "totalPct": 0.22646423601864296,
+  "totalPct": 0.03691537320965548,
   "plannedOut": 0,
   "regions": [
    {
     "name": "Caguas",
-    "out": 2838,
+    "out": 322,
     "total": 250514,
-    "pct": 1.1328708175990165,
+    "pct": 0.12853573053801384,
     "planned": 0
    },
    {
     "name": "Mayaguez",
-    "out": 231,
+    "out": 145,
     "total": 216605,
-    "pct": 0.10664573763301863,
-    "planned": 0
-   },
-   {
-    "name": "San Juan",
-    "out": 225,
-    "total": 253068,
-    "pct": 0.08890890985821993,
+    "pct": 0.06694212968306364,
     "planned": 0
    },
    {
     "name": "Bayamon",
-    "out": 25,
+    "out": 27,
     "total": 216496,
-    "pct": 0.011547557460645924,
+    "pct": 0.0124713620574976,
     "planned": 0
    },
    {
     "name": "Arecibo",
-    "out": 3,
+    "out": 22,
     "total": 177369,
-    "pct": 0.0016913891378989563,
+    "pct": 0.012403520344592347,
+    "planned": 0
+   },
+   {
+    "name": "San Juan",
+    "out": 18,
+    "total": 253068,
+    "pct": 0.007112712788657593,
     "planned": 0
    },
    {
     "name": "Ponce",
-    "out": 2,
+    "out": 5,
     "total": 212508,
-    "pct": 0.0009411410393961639,
+    "pct": 0.00235285259849041,
     "planned": 0
    },
    {
     "name": "Carolina",
-    "out": 1,
+    "out": 3,
     "total": 141663,
-    "pct": 0.0007059006233102504,
+    "pct": 0.002117701869930751,
     "planned": 0
    }
   ],
-  "reportedAt": "12/21/2026 07:30 PM",
+  "reportedAt": "12/22/2026 12:10 AM",
   "loadShedding": false
  },
  "genera": {
   "ok": true,
-  "fetchedAt": "2026-12-21T23:32:25.193Z",
-  "ms": 115,
-  "generation": 2573,
-  "spinning": 161,
-  "operating": 174,
+  "fetchedAt": "2026-12-22T04:10:47.158Z",
+  "ms": 229,
+  "generation": 2319,
+  "spinning": 405,
+  "operating": 430,
   "available": 2736,
-  "demand": 2576,
-  "peakToday": 2581,
+  "demand": 2214,
+  "peakToday": 2330,
   "peakMonth": 2683,
   "peakYear": 3234,
-  "updated": "12/21/2026 7:30:02 PM",
+  "updated": "12/22/2026 12:08:02 AM",
   "fuel": [
    {
     "fuel": "Bunker",
-    "pct": 11
+    "pct": 12
    },
    {
     "fuel": "Diesel",
@@ -86,11 +86,11 @@
    },
    {
     "fuel": "LNG",
-    "pct": 44
+    "pct": 42
    },
    {
     "fuel": "Coal",
-    "pct": 17
+    "pct": 19
    },
    {
     "fuel": "Renew",
@@ -99,97 +99,97 @@
   ],
   "plants": [
    {
-    "type": "COGEN",
-    "name": "Ecoelectrica",
-    "mw": 570
-   },
-   {
     "type": "Vapor",
     "name": "Costa Sur",
-    "mw": 448.7
+    "mw": 461.96
    },
    {
     "type": "COGEN",
     "name": "AES",
-    "mw": 434
+    "mw": 435
    },
    {
-    "type": "Ciclo Combinado",
-    "name": "San Juan",
-    "mw": 307.2
+    "type": "COGEN",
+    "name": "Ecoelectrica",
+    "mw": 400
    },
    {
     "type": "Vapor",
     "name": "Palo Seco",
-    "mw": 288.63
+    "mw": 280.37
+   },
+   {
+    "type": "Ciclo Combinado",
+    "name": "San Juan",
+    "mw": 279.2
    },
    {
     "type": "Turbina de Gas",
     "name": "Estaciones GT",
-    "mw": 158.47
+    "mw": 159.11
    },
    {
     "type": "Turbina de Gas",
     "name": "Mayaguez",
-    "mw": 108.7
+    "mw": 109.9
    },
    {
     "type": "Turbina de Gas",
     "name": "Cambalache",
-    "mw": 102.81
-   },
-   {
-    "type": "Ciclo Combinado",
-    "name": "Aguirre Stag 1",
-    "mw": 80.17
+    "mw": 84.89
    },
    {
     "type": "Ciclo Combinado",
     "name": "Aguirre Stag 2",
-    "mw": 59.62
+    "mw": 60.85
+   },
+   {
+    "type": "Ciclo Combinado",
+    "name": "Aguirre Stag 1",
+    "mw": 60.19
    },
    {
     "type": "Turbina de Gas",
     "name": "Palo Seco",
-    "mw": 33
-   },
-   {
-    "type": "Hidroelectricas",
-    "name": "Dos Bocas",
-    "mw": 5.17
+    "mw": 34.16
    },
    {
     "type": "Renovable",
     "name": "Landfill",
-    "mw": 2.5
-   },
-   {
-    "type": "Hidroelectricas",
-    "name": "Yauco",
-    "mw": 2.33
+    "mw": 2.48
    },
    {
     "type": "Renovable",
     "name": "Wind",
-    "mw": 1.3
+    "mw": 1.4
+   },
+   {
+    "type": "Hidroelectricas",
+    "name": "Dos Bocas",
+    "mw": 0.01
+   },
+   {
+    "type": "Hidroelectricas",
+    "name": "Yauco",
+    "mw": 0.01
    }
   ],
-  "reserve": 174,
-  "category": "narrow"
+  "reserve": 430,
+  "category": "moderate"
  },
  "prasa": {
   "ok": true,
-  "fetchedAt": "2026-12-21T23:32:36.937Z",
-  "ms": 11857,
+  "fetchedAt": "2026-12-22T04:10:52.822Z",
+  "ms": 5892,
   "reservoirs": [
    {
     "id": "50059000",
     "name": "Carraízo (Lago Loíza)",
     "serves": "San Juan metro",
     "ok": true,
-    "level": 40.813,
+    "level": 40.81,
     "unit": "m",
-    "time": "2026-12-21T22:45:00+00:00",
+    "time": "2026-12-22T03:45:00+00:00",
     "spark": []
    },
    {
@@ -197,9 +197,9 @@
     "name": "La Plata",
     "serves": "Metro / north",
     "ok": true,
-    "level": 41.038,
+    "level": 41.011,
     "unit": "m",
-    "time": "2026-12-21T22:45:00+00:00",
+    "time": "2026-12-22T03:45:00+00:00",
     "spark": []
    },
    {
@@ -207,9 +207,9 @@
     "name": "Cidra",
     "serves": "Cidra, Cayey, Caguas",
     "ok": true,
-    "level": 401.156,
+    "level": 401.153,
     "unit": "m",
-    "time": "2026-12-21T22:45:00+00:00",
+    "time": "2026-12-22T03:45:00+00:00",
     "spark": []
    },
    {
@@ -217,9 +217,9 @@
     "name": "Guajataca",
     "serves": "Northwest",
     "ok": true,
-    "level": 195.724,
+    "level": 195.715,
     "unit": "m",
-    "time": "2026-12-21T22:45:00+00:00",
+    "time": "2026-12-22T03:45:00+00:00",
     "spark": []
    },
    {
@@ -227,9 +227,9 @@
     "name": "Toa Vaca",
     "serves": "South",
     "ok": true,
-    "level": 148.172,
+    "level": 148.169,
     "unit": "m",
-    "time": "2026-12-21T23:15:00+00:00",
+    "time": "2026-12-22T03:15:00+00:00",
     "spark": []
    },
    {
@@ -237,9 +237,9 @@
     "name": "Cerrillos",
     "serves": "Ponce",
     "ok": true,
-    "level": 165.43,
+    "level": 165.418,
     "unit": "m",
-    "time": "2026-12-21T22:50:00+00:00",
+    "time": "2026-12-22T03:45:00+00:00",
     "spark": []
    },
    {
@@ -247,9 +247,9 @@
     "name": "Patillas",
     "serves": "Southeast",
     "ok": true,
-    "level": 62.076,
+    "level": 62.079,
     "unit": "m",
-    "time": "2026-12-21T22:45:00+00:00",
+    "time": "2026-12-22T03:45:00+00:00",
     "spark": []
    },
    {
@@ -257,9 +257,9 @@
     "name": "Caonillas",
     "serves": "Arecibo / Utuado",
     "ok": true,
-    "level": 251.021,
+    "level": 251.024,
     "unit": "m",
-    "time": "2026-12-21T22:45:00+00:00",
+    "time": "2026-12-22T03:45:00+00:00",
     "spark": []
    }
   ],
@@ -272,8 +272,8 @@
  },
  "telecom": {
   "ok": true,
-  "fetchedAt": "2026-12-21T23:32:25.950Z",
-  "ms": 868,
+  "fetchedAt": "2026-12-22T04:10:48.299Z",
+  "ms": 1367,
   "networks": [
    {
     "key": "liberty",
@@ -282,7 +282,7 @@
     "code": "14638",
     "ok": true,
     "status": "ok",
-    "worstRatio": 1,
+    "worstRatio": 0.9949238578680203,
     "signals": {
      "bgp": {
       "latest": 1316,
@@ -345,28 +345,15 @@
        1316,
        1316,
        1316,
+       1316,
        1316
       ]
      },
      "ping-slash24": {
-      "latest": 395,
+      "latest": 392,
       "baseline": 394,
-      "ratio": 1.00253807106599,
+      "ratio": 0.9949238578680203,
       "spark": [
-       394,
-       398,
-       399,
-       391,
-       403,
-       383,
-       388,
-       397,
-       395,
-       394,
-       389,
-       392,
-       390,
-       398,
        396,
        390,
        401,
@@ -424,7 +411,21 @@
        393,
        395,
        395,
-       399
+       399,
+       388,
+       398,
+       401,
+       382,
+       401,
+       394,
+       388,
+       396,
+       399,
+       392,
+       392,
+       386,
+       400,
+       389
       ]
      }
     },
@@ -501,6 +502,7 @@
        432,
        432,
        432,
+       432,
        432
       ]
      },
@@ -509,20 +511,6 @@
       "baseline": 130,
       "ratio": 0.9923076923076923,
       "spark": [
-       128,
-       134,
-       124,
-       138,
-       124,
-       127,
-       130,
-       128,
-       131,
-       132,
-       135,
-       132,
-       134,
-       129,
        130,
        127,
        125,
@@ -580,7 +568,21 @@
        127,
        136,
        129,
-       131
+       131,
+       126,
+       140,
+       128,
+       134,
+       129,
+       127,
+       133,
+       127,
+       132,
+       127,
+       125,
+       128,
+       129,
+       130
       ]
      }
     },
@@ -594,7 +596,7 @@
     "code": "10396",
     "ok": true,
     "status": "ok",
-    "worstRatio": 0.975,
+    "worstRatio": 1,
     "signals": {
      "bgp": {
       "latest": 1072,
@@ -657,28 +659,15 @@
        1072,
        1072,
        1072,
+       1072,
        1072
       ]
      },
      "ping-slash24": {
-      "latest": 117,
+      "latest": 122,
       "baseline": 120,
-      "ratio": 0.975,
+      "ratio": 1.0166666666666666,
       "spark": [
-       123,
-       121,
-       118,
-       122,
-       121,
-       119,
-       116,
-       118,
-       124,
-       122,
-       116,
-       119,
-       120,
-       119,
        126,
        124,
        117,
@@ -736,7 +725,21 @@
        120,
        119,
        111,
-       125
+       125,
+       118,
+       117,
+       117,
+       124,
+       122,
+       122,
+       129,
+       120,
+       121,
+       116,
+       121,
+       121,
+       123,
+       122
       ]
      }
     },
@@ -750,7 +753,7 @@
     "code": "PR",
     "ok": true,
     "status": "ok",
-    "worstRatio": 1,
+    "worstRatio": 0.9983388704318937,
     "signals": {
      "bgp": {
       "latest": 4503,
@@ -813,62 +816,87 @@
        4503,
        4503,
        4503,
+       4503,
        4503
       ]
      },
      "ping-slash24": {
-      "latest": 1204,
+      "latest": 1202,
       "baseline": 1204,
-      "ratio": 1,
+      "ratio": 0.9983388704318937,
       "spark": [
-       1205,
-       1216,
-       1207,
-       1199,
-       1198,
-       1204,
+       1228,
+       1196,
        1206,
-       1196,
-       1203,
-       1216,
-       1196,
-       1200,
+       1207,
        1197,
        1216,
-       1220,
-       1194,
-       1205,
-       1210,
-       1189,
-       1213,
-       1188,
-       1208,
-       1213,
-       1216,
-       1216,
-       1198,
        1201,
-       1191,
-       1206,
-       1209,
-       1209,
-       1198,
-       1210,
-       1207,
-       1207,
-       1204,
-       1202,
-       1209,
+       1220,
+       1208,
        1190,
-       1211,
-       1187,
-       1211,
-       1210,
-       1206,
-       1214,
-       1192,
+       1205,
+       1199,
        1217,
-       1196
+       1189,
+       1217,
+       1200,
+       1188,
+       1222,
+       1196,
+       1213,
+       1208,
+       1203,
+       1216,
+       1197,
+       1196,
+       1201,
+       1195,
+       1214,
+       1206,
+       1209,
+       1209,
+       1209,
+       1208,
+       1197,
+       1210,
+       1205,
+       1193,
+       1207,
+       1211,
+       1195,
+       1202,
+       1202,
+       1224,
+       1190,
+       1200,
+       1204,
+       1187,
+       1206,
+       1202,
+       1210,
+       1204,
+       1189,
+       1214,
+       1201,
+       1199,
+       1217,
+       1189,
+       1204,
+       1195,
+       1221,
+       1205,
+       1189,
+       1211,
+       1206,
+       1208,
+       1200,
+       1208,
+       1194,
+       1200,
+       1186,
+       1216,
+       1202
       ]
      }
     },
